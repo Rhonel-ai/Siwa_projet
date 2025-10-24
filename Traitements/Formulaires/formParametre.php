@@ -98,6 +98,8 @@ switch ($_SESSION['config']) {
                     </div>
                     <div class="card-footer">
                         <input type="button" class="btn btn-outline-primary" onclick="valider('<?php echo $valider; ?>');" value="Valider">
+                         <a href="index.php" class="btn btn-secondary ml-2">Annuler</a>
+                         <a href="#" class="btn btn-default ml-2" onclick="retour();">Retour</a>  
                     </div>
                     <!-- </form> -->
                     <!-- /.card -->
@@ -110,3 +112,11 @@ switch ($_SESSION['config']) {
     <!-- /.content -->
 </div>
 </div>
+
+<script>
+  function retour(){
+    document.getElementById('config').value = 'categorie';
+    document.getElementById('myform').submit();
+  }
+
+</script>

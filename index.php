@@ -48,7 +48,6 @@
                       break;
                     case "nouveau-categorie":
                     case "modifier-categorie":
-                    // case "supprimer-categorie":
                       include_once('Traitements/Formulaires/formParametre.php');
                       break;
 
